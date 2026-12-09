@@ -3,7 +3,7 @@
     RootModule = 'Citrix.Cloud.psm1'
 
     # Version number of this module
-    ModuleVersion = '1.0.0'
+    ModuleVersion = '1.0.0.0'
 
     # Supported PSEditions (Windows PowerShell 5.1 = Desktop, PowerShell 7 = Core)
     CompatiblePSEditions = @('Desktop', 'Core')
@@ -28,7 +28,7 @@
 
     # Modules that must be imported into the global environment prior to importing this module
     RequiredModules = @(
-        @{ ModuleName = 'Citrix.Cloud.Authentication'; ModuleVersion = '1.0.0' }
+        @{ ModuleName = 'Citrix.Cloud.Authentication'; ModuleVersion = '1.0.0.1' }
     )
 
     # Functions to export from this module. Keep this list in step with the files in the public folder.
