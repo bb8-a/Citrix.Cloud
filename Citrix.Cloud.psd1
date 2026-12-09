@@ -21,7 +21,7 @@
     Copyright = '(c) 2024-2026 Oort Cloud Systems. All rights reserved. Licensed under the MIT License.'
 
     # Description of the functionality provided by this module
-    Description = 'Cmdlets for the Citrix Cloud REST APIs: administrators, Connectors, resource locations, notifications, service states, system log, webhook subscriptions and the public connectivity allowlist. Signs in through the Citrix.Cloud.Authentication session. Not affiliated with or endorsed by Cloud Software Group or Citrix.'
+    Description = 'Cmdlets for the Citrix Cloud REST APIs: administrators, Connectors, resource locations, notifications, service states, system log, webhook subscriptions, licensing and the public connectivity allowlist. Signs in through the Citrix.Cloud.Authentication session. Not affiliated with or endorsed by Cloud Software Group or Citrix.'
 
     # Minimum version of the PowerShell engine required by this module
     PowerShellVersion = '5.1'
@@ -33,10 +33,29 @@
 
     # Functions to export from this module. Keep this list in step with the files in the public folder.
     FunctionsToExport = @(
+        'Get-CitrixCloudActiveUse'
+        'Get-CitrixCloudActiveUseHistory'
         'Get-CitrixCloudAdministrator'
         'Get-CitrixCloudAdministratorAccess'
+        'Get-CitrixCloudBandwidthDetail'
+        'Get-CitrixCloudBandwidthOverage'
+        'Get-CitrixCloudBandwidthSummary'
+        'Get-CitrixCloudBandwidthTrend'
+        'Get-CitrixCloudBandwidthUsage'
+        'Get-CitrixCloudBandwidthUsageHistory'
+        'Get-CitrixCloudConcurrentLicenseHistory'
+        'Get-CitrixCloudConcurrentLicenseSummary'
         'Get-CitrixCloudConnector'
         'Get-CitrixCloudConnectorMetricData'
+        'Get-CitrixCloudCspLicenseHistory'
+        'Get-CitrixCloudCspLicenseSummary'
+        'Get-CitrixCloudCspOnPremLicenseHistory'
+        'Get-CitrixCloudCspOnPremLicenseSummary'
+        'Get-CitrixCloudCspOnPremLicenseUsage'
+        'Get-CitrixCloudLicenseDevice'
+        'Get-CitrixCloudLicenseHistory'
+        'Get-CitrixCloudLicenseUsage'
+        'Get-CitrixCloudLicenseUser'
         'Get-CitrixCloudNotification'
         'Get-CitrixCloudResourceLocation'
         'Get-CitrixCloudServiceState'
@@ -50,7 +69,9 @@
         'Remove-CitrixCloudAdministratorInvitation'
         'Remove-CitrixCloudConnector'
         'Remove-CitrixCloudResourceLocation'
+        'Revoke-CitrixCloudLicense'
         'Set-CitrixCloudAdministratorAccess'
+        'Set-CitrixCloudCspOnPremUserTag'
         'Set-CitrixCloudResourceLocation'
     )
 
@@ -72,7 +93,7 @@
             ProjectUri = 'https://github.com/bb8-a/Citrix.Cloud'
 
             # Release notes for this module
-            ReleaseNotes = 'Initial release. 19 cmdlets for administrators, Connectors, resource locations, notifications, service states, the system log, webhook subscriptions and the connectivity allowlist.'
+            ReleaseNotes = 'Initial release. 40 cmdlets for administrators, Connectors, resource locations, notifications, service states, the system log, webhook subscriptions, licensing and the connectivity allowlist.'
         }
     }
 
